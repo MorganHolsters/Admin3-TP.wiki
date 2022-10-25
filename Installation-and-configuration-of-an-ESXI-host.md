@@ -15,10 +15,10 @@
 [ ] - Prepare monitor and keyboard/mouse with appropriate cables
 [ ] - Plug in the bootable USB from the previous step
 [ ] - Power up the server
-![Image from physical server booting](https://user-images.githubusercontent.com/64076952/197779415-fed5dbd2-917b-4afd-8248-5a6178ba2e87.png)
+![Image from physical server booting](https://user-images.githubusercontent.com/64076952/197779415-fed5dbd2-917b-4afd-8248-5a6178ba2e87.png)  
 [ ] - Write down the ILO IPV4 address
-[ ] - When the system displays the "Splash Screen" you must press F9 rapidely
-![HP Splash Screen](https://user-images.githubusercontent.com/64076952/197780068-443e7ac8-4fdc-449d-87a9-d1517e1e6e05.png)
+[ ] - When the system displays the "Splash Screen" you must press F9 rapidly
+![HP Splash Screen](https://user-images.githubusercontent.com/64076952/197780068-443e7ac8-4fdc-449d-87a9-d1517e1e6e05.png)  
 [ ] - 
 [ ] - 
 [ ] - 
