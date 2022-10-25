@@ -1,4 +1,4 @@
-**`Contributeur unique : Morgan Holsters`**
+**`Sole contributor : Morgan Holsters`**
 
 # Installation
 ## Pre-requisites 
