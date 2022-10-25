@@ -54,7 +54,7 @@ This allows you to remotely configure and monitor your physical server and chang
 ![image](https://user-images.githubusercontent.com/64076952/197788974-4c166170-8077-4d7c-abc2-0b698449999b.png)  
 - [ ] - Select the **drive from which you wish to `install` the ESXI** (If you have configured raid as indicated previously you will see all your raid configurations instead) 
 ![image](https://user-images.githubusercontent.com/64076952/197789093-8e37dd90-ac02-4faf-95d2-08100c1a3af9.png)   
-- [ ] - Select the keyboard layout you wish to use (default is QWERTY)
+- [ ] - Select the keyboard layout you wish to use (default is QWERTY)   
 ![image](https://user-images.githubusercontent.com/64076952/197789467-6c16c134-7346-4bc0-b39d-aa5d71ec261b.png)  
 - [ ] -  Input a root password **You will not be able to visualize it**
 ![image](https://user-images.githubusercontent.com/64076952/197789777-3b9069bd-3cef-4524-a894-bd95e724672a.png)    
