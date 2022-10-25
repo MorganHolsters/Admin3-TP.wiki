@@ -17,8 +17,36 @@
 - [ ] - Power up the server
 ![Image from physical server booting](https://user-images.githubusercontent.com/64076952/197779415-fed5dbd2-917b-4afd-8248-5a6178ba2e87.png)  
 - [ ] - Write down the ILO IPV4 address
+1. Date and time BIOS
+- [ ] - When the system displays the "Splash Screen" you must press F9 rapidly to configure the BIOS
+![HP Splash Screen](https://user-images.githubusercontent.com/64076952/197780068-443e7ac8-4fdc-449d-87a9-d1517e1e6e05.png)   
+- [ ] - When you are on the system utilities you simply select the Date Time Boot Menu
+![Date and TIME BIOS](https://user-images.githubusercontent.com/64076952/197784558-f5135978-98ef-482a-8501-b229d4028b78.png)  
+  
+2. Configuring RAID array
 - [ ] - When the system displays the "Splash Screen" you must press F9 rapidly
 ![HP Splash Screen](https://user-images.githubusercontent.com/64076952/197780068-443e7ac8-4fdc-449d-87a9-d1517e1e6e05.png)  
+- [ ] - Upon entering the **system utilities** go to System configuration and press enter (navigation is done with the **arrow keys** and selection is made using the **enter** key > You may then select **smart array** 
+![Selecting Smart array](https://user-images.githubusercontent.com/64076952/197783749-b369e909-821c-428f-9775-2c74e6f0887e.png)
+
+3. Configure ILO (HP servers only) 
+This allows you to remotely configure and monitor your physical server and change BIOS settings.  
+- [ ] - Plugin RJ45 cable to the corresponding ILO ethernet port
+![HPE ILO port](https://user-images.githubusercontent.com/64076952/197785518-2a4d9a75-a623-4d0d-9743-1d4e651c5e83.png)  
+- [ ] - When the system displays the "Splash Screen" you must press F9 rapidly
+![HP Splash Screen](https://user-images.githubusercontent.com/64076952/197780068-443e7ac8-4fdc-449d-87a9-d1517e1e6e05.png)  
+- [ ] - Upon entering the **system utilities** go to System configuration and press enter (navigation is done with the **arrow keys** and selection is made using the **enter** key > You may then select **smart array** 
+![Selecting Smart array](https://user-images.githubusercontent.com/64076952/197783749-b369e909-821c-428f-9775-2c74e6f0887e.png)  
+- [ ] - Select the **iLO 4 Configuration Utility**
+- [ ] - Set DHCP to OFF and assign an IP (this includes IP, Subnet, Gateway)
+- [ ] - Reboot server
+- [ ] - You can now login to the corresponding IP address and enter the username and password **located on the label attached to the device**
+- [ ] - 
+- [ ] - 
+- [ ] - 
+- [ ] - 
+- [ ] - 
+- [ ] - 
 - [ ] - 
 - [ ] - 
 - [ ] - 
