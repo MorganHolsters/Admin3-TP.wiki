@@ -16,7 +16,7 @@
 * Physical server checklist  
 - [ x ]Prepare monitor and keyboard/mouse with appropriate cables
 - [ ] - Plug in the bootable USB from the previous step
-- [ ] - Power up the server
+- [ ] - Power up the server  
 ![Image from physical server booting](https://user-images.githubusercontent.com/64076952/197779415-fed5dbd2-917b-4afd-8248-5a6178ba2e87.png)  
 - [ ] - Write down the ILO IPV4 address
 1. Date and time BIOS
