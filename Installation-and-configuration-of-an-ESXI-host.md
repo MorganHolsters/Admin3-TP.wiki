@@ -11,7 +11,7 @@
 
 ## Physical server
 ### Checklist
-* Physical server checklist
+* Physical server checklist  
 [ ] - Prepare monitor and keyboard/mouse with appropriate cables
 [ ] - Plug in the bootable USB from the previous step
 [ ] - Power up the server
