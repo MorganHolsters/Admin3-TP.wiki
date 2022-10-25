@@ -41,14 +41,31 @@ This allows you to remotely configure and monitor your physical server and chang
 - [ ] - Set DHCP to OFF and assign an IP (this includes IP, Subnet, Gateway)
 - [ ] - Reboot server
 - [ ] - You can now login to the corresponding IP address and enter the username and password **located on the label attached to the device**
+![iLO 4](https://user-images.githubusercontent.com/64076952/197788506-b15ce65e-eda4-4b4c-b47a-a74af8050bda.png)  
+
+4. Installing ESXI from a bootable USB
+- [ ] - Enter the Boot menu from the "splash screen" using the **F11** function key  
+![Boot menu Spash Screen](https://user-images.githubusercontent.com/64076952/197786685-924c8826-3048-4f2a-b14b-c3a7466cad3a.png)   
+- [ ] - Select the bootable USB containing the ISO for ESXI V7.0
+- [ ] - Reboot server and let it boot automatically on the USB
+- [ ] - Press enter on the ESXI 7 installation prompt 
+![image](https://user-images.githubusercontent.com/64076952/197788974-4c166170-8077-4d7c-abc2-0b698449999b.png)  
+- [ ] - Select the **drive from which you wish to `install` the ESXI** (If you have configured raid as indicated previously you will see all your raid configurations instead) 
+![image](https://user-images.githubusercontent.com/64076952/197789093-8e37dd90-ac02-4faf-95d2-08100c1a3af9.png)   
+- [ ] - Select the keyboard layout you wish to use (default is QWERTY)
+![image](https://user-images.githubusercontent.com/64076952/197789467-6c16c134-7346-4bc0-b39d-aa5d71ec261b.png)  
+- [ ] -  Input a root password **You will not be able to visualize it**
+![image](https://user-images.githubusercontent.com/64076952/197789777-3b9069bd-3cef-4524-a894-bd95e724672a.png)    
+- [ ] - When the installation is complete please remove the USB and reboot the server
+![image](https://user-images.githubusercontent.com/64076952/197790180-54eca5e2-bca1-4a49-82a4-1694ba143dcf.png)  
+- [ ] - When the server has rebooted it will then go into the ESXI boot and you will receive the following prompt (It gives you the **management IP for the server ** )
+![image](https://user-images.githubusercontent.com/64076952/197790768-7ac71bcf-5451-4f44-aed9-d318081e8be3.png)  
 - [ ] - 
 - [ ] - 
 - [ ] - 
-- [ ] - 
-- [ ] - 
-- [ ] - 
-- [ ] - 
-- [ ] - 
-- [ ] - 
-- [ ] - 
-- [ ] - 
+
+## Cloud based server
+
+## Usefull links 
+* https://linuxhint.com/setup-synology-nas-vmware-datastore/ 
+* http://woshub.com/shrinking-vmdk-virtual-disk-vmware-esxi/
