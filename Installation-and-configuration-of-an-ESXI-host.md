@@ -1,3 +1,5 @@
+**`Contributeur unique : Morgan Holsters`**
+
 # Installation
 ## Pre-requisites 
 * A physical server or a cloud-based server
@@ -60,11 +62,15 @@ This allows you to remotely configure and monitor your physical server and chang
 ![image](https://user-images.githubusercontent.com/64076952/197790180-54eca5e2-bca1-4a49-82a4-1694ba143dcf.png)  
 - [ ] - When the server has rebooted it will then go into the ESXI boot and you will receive the following prompt (It gives you the **management IP for the server ** )
 ![image](https://user-images.githubusercontent.com/64076952/197790768-7ac71bcf-5451-4f44-aed9-d318081e8be3.png)  
-- [ ] - 
-- [ ] - 
-- [ ] - 
+- [ ] - Go to any browser and type in the IP address that is displayed and you will land on the page that allows you to configure and monitor 
 
-## Cloud based server
+
+## Configuration ESXI 7
+### Create a VM
+### Create and manage storage
+
+- [ ] - 
+- [ ] - 
 
 ## Usefull links 
 * https://linuxhint.com/setup-synology-nas-vmware-datastore/ 
